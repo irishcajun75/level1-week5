@@ -1,0 +1,21 @@
+/* Style: make it easy to read on a phone and on a computer */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Button: clear, big enough to tap, named by what it does */
+button {
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+}
+
+/* Narrow screens: a little less padding, so the text still fits */
+@media (max-width: 600px) {
+  body {
+    padding: 0.5rem;
+  }
+}
